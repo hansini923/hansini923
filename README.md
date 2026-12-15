@@ -49,7 +49,6 @@ Published research paper in IJSDR:
 - **GitHub:** https://github.com/hansini923
 - **LinkedIn:** https://www.linkedin.com/in/hansini-m-n-487b132a1?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 - **Email:** hansinimn@gmail.com
-
 ---
 
 *Always curious, continuously learning, and building solutions through code.*
