@@ -1,4 +1,4 @@
-# hansin923
+# hansini923
 # Hi, I'm Hansini M.N. 👋
 
 ### AI/ML Enthusiast | Aspiring Software Engineer
